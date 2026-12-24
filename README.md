@@ -72,7 +72,6 @@ Backend-driven web application.
 | Role | Company | Period |
 | :--- | :--- | :--- |
 | **Software Engineer** | AppDevs | Current |
-| Junior Laravel Developer | AppDevs & AmaderCodeLab | Feb 2023 – May 2023 |
 
 <details>
 <summary><b>How I work</b></summary>
