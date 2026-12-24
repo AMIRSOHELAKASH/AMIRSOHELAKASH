@@ -35,7 +35,7 @@ I build backend systems, REST APIs, payment workflows, and third-party integrati
 ## Experience
 
 - **Software Engineer, AppDevs** (current): Laravel applications, integrations, and business workflows
-- **Junior Laravel Developer, AppDevs & AmaderCodeLab** (Feb 2023 – May 2023)
+- **Junior Laravel Developer, AppDevs** (Feb 2023 – May 2023)
 
 ## How I work
 
